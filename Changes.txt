@@ -1,0 +1,11 @@
+Overall, I had a simpler version than the more ambitious design I initially envisioned for my personal 2D project.
+I kept the overall gameplay core the way I intended/designed it to be - that being the rising lava, damage, and enemies.
+What didn't make the cut just yet unfortunately as of the time being:
+1. Dashing left/right
+2. Vertical descent with doubletapping S key
+3. Item pickups
+4. Blocking/parrying system
+5. Rather than show the player's current altitude, I keep track of the time for a "speedrun" type of gameplay
+
+Otherwise, everything else has been on track with my one-pager with the addition of tracking the shortest recorded time
+and having a start menu and pause menu system that takes the timer into account.
